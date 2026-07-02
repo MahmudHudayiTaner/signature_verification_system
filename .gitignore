@@ -1,0 +1,32 @@
+# Python sanal ortamı (Virtual Environment)
+venv/
+.venv/
+env/
+
+# Büyük Model Ağırlıkları (Lokal Yapay Zeka Dosyaları)
+models/
+*.pth
+
+# Lokal Veritabanı ve İmza Depolama Klasörleri
+local_signature_database/
+stored_signatures/
+data/
+dataset/
+
+# Python Çalışma Dosyaları ve Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Geçici Test Dosyaları
+temp_*
+temp_/
+
+# Editör ve Sistem Ayarları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
